@@ -97,6 +97,7 @@ def merge():
         print(f"{start} {end}")
 
 if __name__ == '__main__':
+
     merge()
 
 
