@@ -47,7 +47,9 @@ def longest_valid_segment(s):
 
 
 if __name__ == "__main__":
+
     s = input().strip()
+    
     print(longest_valid_segment(s))
 
 
@@ -91,6 +93,7 @@ def merge():
             
     
     for start, end in res:
+    
         print(f"{start} {end}")
 
 if __name__ == '__main__':
